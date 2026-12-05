@@ -1,0 +1,31 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true
+    },
+    "level1": {
+        "id": "level1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDAxMDkwOTA5MDkwOTA5MDkwOTA5MDkwOTA5MDkwOTA1MDMwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDcwMzA0MGEwYTA0MDQwNDA0MDQwNDA0MGEwYTA0MDQwNzAzMDQwYTBhMDQwNDA0MDQwNDA0MDQwYTBhMDQwNDA3MDMwNDBhMGEwNDA0MDQwNDA0MDQwNDBhMGEwNDA0MDcwMzA0MGEwYTBhMGEwNDA0MDQwNDA0MGEwYTA0MDQwNzAzMDQwYTBhMGEwYTA0MDQwNDA0MDQwYTBhMDQwNDA3MDMwNDA0MDQwYTBhMDQwNDA0MDQwNDA0MDQwNDA0MDcwMzA0MDQwNDBhMGEwNDA0MDQwNDA0MDQwNDA0MDQwNzAzMDQwNDA0MGEwYTA0MDQwNDA0MDQwNDA0MDQwNDA3MDMwNDA0MDQwYTBhMDQwNDA0MDQwNDA0MDQwYTA0MDcwMzA0MDQwNDBhMGEwNDA0MDQwNDA0MDQwNDBhMDQwNzAzMDQwNDA0MGEwYTA0MDQwNDA0MDQwNDA0MGEwNDA3MDMwNDA0MDQwYTBhMDQwNDA0MDQwNDA0MDQwYTA0MDcwMzA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDBhMDQwNzAyMDgwODA4MDgwODA4MDgwODA4MDgwODA4MGEwODA2MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDIyMDAwMDAwMjAwMjAwMDAyMjAwMDAwMDIwMDIwMDAwMjIwMDAwMDAyMDAyMDAwMDIyMjIwMDAwMjAwMjAwMDAyMjIyMDAwMDIwMDIwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMjIwMDAwMDAwMDAwMDAwMDIyMDAwMDAwMDAwMDAwMDAyMjAwMDAwMDIwMDAwMDAwMjIwMDAwMDAyMDAwMDAwMDIyMDAwMDAwMjAwMDAwMDAyMjAwMDAwMDIwMDAwMDAwMDAwMDAwMDAyMDAwMDAwMDAwMDAwMDAwMjAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.castle.tilePath1",
+            "sprites.castle.tilePath7",
+            "sprites.castle.tilePath4",
+            "sprites.castle.tilePath5",
+            "sprites.castle.tilePath3",
+            "sprites.castle.tilePath9",
+            "sprites.castle.tilePath6",
+            "sprites.castle.tilePath8",
+            "sprites.castle.tilePath2",
+            "sprites.castle.tileGrass1"
+        ],
+        "displayName": "level1"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
