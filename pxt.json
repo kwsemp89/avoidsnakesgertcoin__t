@@ -1,5 +1,6 @@
 {
     "name": "Avoid the snakes! Get the coin",
+    "version": "0.0.1",
     "description": "",
     "dependencies": {
         "device": "*"
