@@ -1,5 +1,5 @@
-// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.33/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.1","target":"arcade","targetVersion":"4.1.33","repo":"kwsemp89/avoidsnakesgertcoin__t"}
-// total=2322833 new=2.66% cached=74.27% other=23.08%
+// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.33/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.1.0","target":"arcade","targetVersion":"4.1.33","repo":"kwsemp89/avoidsnakesgertcoin__t"}
+// total=2324062 new=2.71% cached=74.23% other=23.07%
 (function (ectx) {
 'use strict';
 const runtime = ectx.runtime;
@@ -57,19 +57,19 @@ const _hex5703 = pxsim.BufferMethods.createBufferFromHex("8704100010000000777777
 const _hex5705 = pxsim.BufferMethods.createBufferFromHex("8704100010000000dddddddddddd6d77d1ddddd1dddd7677dddddddddddd6d76dddddddddddbdd77dddddddddddd6d77ddddddbbdddd7d76dddbddbbdddddd7ddddddddddddddd76dddddddddddddd76dddddddddddd7677dddddddddddd6d76ddddddddddd17d77dd11dddddddd7d76dd11dddddddd6d77ddddddbddddddd76dddddddddddddd76")
 const _hex5707 = pxsim.BufferMethods.createBufferFromHex("8704100010000000bddddddddddd6d77dddddd1dd1dd7d76dddddd1dd1bddd77dddddddddddd6d77dddddddddddddd76ddd1dddddddd6d77dddddddddddddd76ddddddddd1dddd76dddddddddddd6d76ddddbbdddddd6d77ddddbbdddddd6d77dddddddddd1ddd76dddddddddddd6d77ddd6ddd6dd66777766676d67766776777777777777777777")
 const _hex7045 = pxsim.BufferMethods.createBufferFromHex("87041000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000")
-const _hex7137 = pxsim.BufferMethods.createBufferFromHex("87041000100000000000000000000000000000f00f00000000f0fffffee0440000ffefefee4f4d00f0ff2effe4feff00f0eff2bfd12e42ffffe2f2fedf2442ff2fe2f24edd24520f2fe2f24edd24520fffe2f2fedf2442fff0eff2bfd12e42fff0ff2effe4feff0000ffeeefee4f4d0000f0fffffee04400000000f00f0000000000000000000000")
-const _hex7149 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055dd0f5b1dd1fd5b5315fd5b3dd3fdb055550f00bbcc00")
-const _hex7158 = pxsim.BufferMethods.createBufferFromHex("870408000800000000bbcc00b055d50f5b3dd3fd5b5315fd5b5315fd5b1dd1fdb055dd0f00bbcc00")
-const _hex7160 = pxsim.BufferMethods.createBufferFromHex("870408000800000000bbcc00b055550f5b3dd3fd5b5315fd5b1dd1fdb055dd0f00bbcc0000000000")
-const _hex7162 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055550f5b3d13fd5b11d1fdb055dd0f00bbcc0000000000")
-const _hex7164 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000000000b0bbcb0c5b51ddf35b51ddf3b0bbcb0c0000000000000000")
-const _hex7166 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055dd0f5b11d1fd5b3d13fdb055550f00bbcc0000000000")
-const _hex7168 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055dd0f5b1dd1fd5b5315fd5b3dd3fdb055550f00bbcc00")
-const _hex7172 = pxsim.BufferMethods.createBufferFromHex("87041000100000000000000000c0ff0000c0fc0f001c610f006c77f7c01711c6c0776c777f1711c16c77f6772c1211c17c7766777c7711c17c7766777c6716c17c77f6677cfc66c17c776cc767cf6cc16c777777c7cc66c6c0777777f66666c6006c77677f6766f600c0fcff7767c60f000000c077c6ff00000000007c0c000000000000c00c0000")
+const _hex26225 = pxsim.BufferMethods.createBufferFromHex("87041000100000000000000000000000000000f00f00000000f0fffffee0440000ffefefee4f4d00f0ff2effe4feff00f0eff2bfd12e42ffffe2f2fedf2442ff2fe2f24edd24520f2fe2f24edd24520fffe2f2fedf2442fff0eff2bfd12e42fff0ff2effe4feff0000ffeeefee4f4d0000f0fffffee04400000000f00f0000000000000000000000")
+const _hex26238 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055dd0f5b1dd1fd5b5315fd5b3dd3fdb055550f00bbcc00")
+const _hex26247 = pxsim.BufferMethods.createBufferFromHex("870408000800000000bbcc00b055d50f5b3dd3fd5b5315fd5b5315fd5b1dd1fdb055dd0f00bbcc00")
+const _hex26249 = pxsim.BufferMethods.createBufferFromHex("870408000800000000bbcc00b055550f5b3dd3fd5b5315fd5b1dd1fdb055dd0f00bbcc0000000000")
+const _hex26251 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055550f5b3d13fd5b11d1fdb055dd0f00bbcc0000000000")
+const _hex26253 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000000000b0bbcb0c5b51ddf35b51ddf3b0bbcb0c0000000000000000")
+const _hex26255 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055dd0f5b11d1fd5b3d13fdb055550f00bbcc0000000000")
+const _hex26257 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000bbcc00b055dd0f5b1dd1fd5b5315fd5b3dd3fdb055550f00bbcc00")
 const _hex7056 = pxsim.BufferMethods.createBufferFromHex("10001000010909090909090909090909090909050304040404040404040404040404040703040a0a040404040404040a0a04040703040a0a040404040404040a0a04040703040a0a040404040404040a0a04040703040a0a0a0a04040404040a0a04040703040a0a0a0a04040404040a0a040407030404040a0a04040404040404040407030404040a0a04040404040404040407030404040a0a04040404040404040407030404040a0a040404040404040a0407030404040a0a040404040404040a0407030404040a0a040404040404040a0407030404040a0a040404040404040a0407030404040404040404040404040a0407020808080808080808080808080a0806")
 const _hex7058 = pxsim.BufferMethods.createBufferFromHex("87041000100000000000000000000000000000000000000000222202000000000022220200000000000020222222220000002022222222000000000000000000000000000000000000000000000000000000000000000000000000000000000000222202000000000022220200000000000000000022222200000000000000000000000000000000")
-const _hex7186 = pxsim.BufferMethods.createBufferFromHex("8704100010000000000000000000ff000000000000c0fd0000000000c0ccfd00000000c0ccdcfd000000cc1cd1ddf10000c0bb111111110f005cbb11111c110fc055bb1b1111110fc055bbbbbb11b1f5c0551b111111bbf5c055bb11b1bb5bf5c055b51111115bf5c05cc5cc5bfb5ff5005cc5005bbbf0ff00c00c005c550c0000000000cccc0c00")
-const _hex7193 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000999900909999099889989998968999986996999099990900999900")
+const _hex26263 = pxsim.BufferMethods.createBufferFromHex("8704100010000000000000000000ff000000000000c0fd0000000000c0ccfd00000000c0ccdcfd000000cc1cd1ddf10000c0bb111111110f005cbb11111c110fc055bb1b1111110fc055bbbbbb11b1f5c0551b111111bbf5c055bb11b1bb5bf5c055b51111115bf5c05cc5cc5bfb5ff5005cc5005bbbf0ff00c00c005c550c0000000000cccc0c00")
+const _hex26270 = pxsim.BufferMethods.createBufferFromHex("87040800080000000000000000999900909999099889989998968999986996999099990900999900")
+const _hex26280 = pxsim.BufferMethods.createBufferFromHex("87041000100000000000000000c0ff0000c0fc0f001c610f006c77f7c01711c6c0776c777f1711c16c77f6772c1211c17c7766777c7711c17c7766777c6716c17c77f6677cfc66c17c776cc767cf6cc16c777777c7cc66c6c0777777f66666c6006c77677f6766f600c0fcff7767c60f000000c077c6ff00000000007c0c000000000000c00c0000")
 const _hex11660 = pxsim.BufferMethods.createBufferFromHex("87040500050000000100010010100000000100001010000001000100")
 const _hex11688 = pxsim.BufferMethods.createBufferFromHex("87040800070000001011000001000100010010001000000101001000010001001011000000000000")
 const _hex11690 = pxsim.BufferMethods.createBufferFromHex("8704080007000000c0cc00002c220c002222c2002222220c20222202222422004222020020220000")
@@ -638,7 +638,7 @@ const pxsim_pxtrt = pxsim.pxtrt;
 const pxsim_numops = pxsim.numops;
 
 
-function _main___P25208(s) {
+function _main___P26321(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -1088,223 +1088,197 @@ switch (step) {
     s.callLocIdx = 69; s.pc = 40; return s.tmp_0;
   case 40:
     r0 = s.retval;
-    globals.Goal___4449 = (r0);
+    globals.Goal___26159 = (r0);
     s.tmp_0 = SpriteKind_create__P2529_mk(s);
     s.callLocIdx = 70; s.pc = 41; return s.tmp_0;
   case 41:
     r0 = s.retval;
-    globals.LifeChanger___4450 = (r0);
+    globals.LifeChanger___26162 = (r0);
     s.tmp_0 = SpriteKind_create__P2529_mk(s);
     s.callLocIdx = 71; s.pc = 42; return s.tmp_0;
   case 42:
     r0 = s.retval;
-    globals.ScoreChanger___4451 = (r0);
+    globals.ScoreChanger___26165 = (r0);
     s.tmp_0 = sprites_onOverlap__P2508_mk(s);
     s.tmp_0.arg0 = globals.Player___2530;
-    s.tmp_0.arg1 = globals.LifeChanger___4450;
-    s.tmp_0.arg2 = inline__P7090;
+    s.tmp_0.arg1 = globals.LifeChanger___26162;
+    s.tmp_0.arg2 = inline__P26170;
     s.callLocIdx = 74; s.pc = 43; return s.tmp_0;
   case 43:
     r0 = s.retval;
     s.tmp_0 = sprites_onOverlap__P2508_mk(s);
     s.tmp_0.arg0 = globals.Player___2530;
-    s.tmp_0.arg1 = globals.ScoreChanger___4451;
-    s.tmp_0.arg2 = inline__P7101;
+    s.tmp_0.arg1 = globals.ScoreChanger___26165;
+    s.tmp_0.arg2 = inline__P26181;
     s.callLocIdx = 76; s.pc = 44; return s.tmp_0;
   case 44:
     r0 = s.retval;
     s.tmp_0 = info_onScore__P2629_mk(s);
     s.tmp_0.arg0 = 15;
-    s.tmp_0.arg1 = inline__P7106;
+    s.tmp_0.arg1 = inline__P26186;
     s.callLocIdx = 78; s.pc = 45; return s.tmp_0;
   case 45:
     r0 = s.retval;
     s.tmp_0 = info_onCountdownEnd__P2634_mk(s);
-    s.tmp_0.arg0 = inline__P7109;
+    s.tmp_0.arg0 = inline__P26189;
     s.callLocIdx = 80; s.pc = 46; return s.tmp_0;
   case 46:
     r0 = s.retval;
     s.tmp_0 = sprites_onOverlap__P2508_mk(s);
     s.tmp_0.arg0 = globals.Player___2530;
-    s.tmp_0.arg1 = globals.Goal___4449;
-    s.tmp_0.arg2 = inline__P7114;
+    s.tmp_0.arg1 = globals.Goal___26159;
+    s.tmp_0.arg2 = inline__P26194;
     s.callLocIdx = 82; s.pc = 47; return s.tmp_0;
   case 47:
     r0 = s.retval;
     s.tmp_0 = sprites_onOverlap__P2508_mk(s);
     s.tmp_0.arg0 = globals.Player___2530;
     s.tmp_0.arg1 = globals.Enemy___2533;
-    s.tmp_0.arg2 = inline__P7121;
-    s.callLocIdx = 84; s.pc = 48; return s.tmp_0;
+    s.tmp_0.arg2 = inline__P26201;
+    s.callLocIdx = 85; s.pc = 48; return s.tmp_0;
   case 48:
     r0 = s.retval;
-    globals.mySprite2___4452 = (null);
+    globals.Snake1___26212 = (null);
+    globals.mySprite2___26214 = (null);
     s.tmp_0 = info_setScore__P2622_mk(s);
     s.tmp_0.arg0 = 0;
-    s.callLocIdx = 85; s.pc = 49; return s.tmp_0;
+    s.callLocIdx = 86; s.pc = 49; return s.tmp_0;
   case 49:
     r0 = s.retval;
     s.tmp_0 = info_setLife__P2626_mk(s);
     s.tmp_0.arg0 = 3;
-    s.callLocIdx = 86; s.pc = 50; return s.tmp_0;
+    s.callLocIdx = 87; s.pc = 50; return s.tmp_0;
   case 50:
     r0 = s.retval;
     s.tmp_0 = info_startCountdown__P2631_mk(s);
     s.tmp_0.arg0 = 30;
-    s.callLocIdx = 87; s.pc = 51; return s.tmp_0;
+    s.callLocIdx = 88; s.pc = 51; return s.tmp_0;
   case 51:
     r0 = s.retval;
     s.tmp_0 = tiles_setCurrentTilemap__P2816_mk(s);
     s.tmp_1 = helpers_getTilemapByName__P3403_mk(s);
     s.tmp_1.arg0 = "level1";
-    s.callLocIdx = 88; s.pc = 53; return s.tmp_1;
+    s.callLocIdx = 89; s.pc = 53; return s.tmp_1;
   case 53:
     r0 = s.retval;
     s.tmp_0.arg0 = r0;
-    s.callLocIdx = 89; s.pc = 52; return s.tmp_0;
+    s.callLocIdx = 90; s.pc = 52; return s.tmp_0;
   case 52:
     r0 = s.retval;
     s.tmp_0 = sprites_create__P2317_mk(s);
-    r0 = pxsim.image.ofBuffer(_hex7137);
+    r0 = pxsim.image.ofBuffer(_hex26225);
     s.tmp_0.arg0 = r0;
     s.tmp_0.arg1 = globals.Player___2530;
-    s.callLocIdx = 90; s.pc = 54; return s.tmp_0;
+    s.callLocIdx = 91; s.pc = 54; return s.tmp_0;
   case 54:
     r0 = s.retval;
-    globals.mySprite___4453 = (r0);
+    globals.mySprite___26222 = (r0);
     s.tmp_0 = tiles_placeOnTile__P2825_mk(s);
-    s.tmp_0.arg0 = globals.mySprite___4453;
+    s.tmp_0.arg0 = globals.mySprite___26222;
     s.tmp_1 = tiles_getTileLocation__P2819_mk(s);
     s.tmp_1.arg0 = 0;
     s.tmp_1.arg1 = 15;
-    s.callLocIdx = 91; s.pc = 56; return s.tmp_1;
+    s.callLocIdx = 92; s.pc = 56; return s.tmp_1;
   case 56:
     r0 = s.retval;
     s.tmp_0.arg1 = r0;
-    s.callLocIdx = 92; s.pc = 55; return s.tmp_0;
+    s.callLocIdx = 93; s.pc = 55; return s.tmp_0;
   case 55:
     r0 = s.retval;
     s.tmp_0 = scene_cameraFollowSprite__P2942_mk(s);
-    s.tmp_0.arg0 = globals.mySprite___4453;
-    s.callLocIdx = 93; s.pc = 57; return s.tmp_0;
+    s.tmp_0.arg0 = globals.mySprite___26222;
+    s.callLocIdx = 94; s.pc = 57; return s.tmp_0;
   case 57:
     r0 = s.retval;
     s.tmp_0 = controller_moveSprite__P2190_mk(s);
-    s.tmp_0.arg0 = globals.mySprite___4453;
+    s.tmp_0.arg0 = globals.mySprite___26222;
     s.tmp_0.arg1 = 100;
     s.tmp_0.arg2 = 100;
-    s.callLocIdx = 94; s.pc = 58; return s.tmp_0;
+    s.callLocIdx = 95; s.pc = 58; return s.tmp_0;
   case 58:
     r0 = s.retval;
     s.tmp_0 = sprites_create__P2317_mk(s);
-    r0 = pxsim.image.ofBuffer(_hex7149);
+    r0 = pxsim.image.ofBuffer(_hex26238);
     s.tmp_0.arg0 = r0;
-    s.tmp_0.arg1 = globals.Goal___4449;
-    s.callLocIdx = 95; s.pc = 59; return s.tmp_0;
+    s.tmp_0.arg1 = globals.Goal___26159;
+    s.callLocIdx = 96; s.pc = 59; return s.tmp_0;
   case 59:
     r0 = s.retval;
-    globals.Coin___4454 = (r0);
+    globals.Coin___26235 = (r0);
     s.tmp_0 = tiles_placeOnTile__P2825_mk(s);
-    s.tmp_0.arg0 = globals.Coin___4454;
+    s.tmp_0.arg0 = globals.Coin___26235;
     s.tmp_1 = tiles_getTileLocation__P2819_mk(s);
     s.tmp_1.arg0 = 15;
     s.tmp_1.arg1 = 15;
-    s.callLocIdx = 96; s.pc = 61; return s.tmp_1;
+    s.callLocIdx = 97; s.pc = 61; return s.tmp_1;
   case 61:
     r0 = s.retval;
     s.tmp_0.arg1 = r0;
-    s.callLocIdx = 97; s.pc = 60; return s.tmp_0;
+    s.callLocIdx = 98; s.pc = 60; return s.tmp_0;
   case 60:
     r0 = s.retval;
     r0 = pxsim_Array__mk();
     s.tmp_0 = r0;
-    r0 = pxsim.image.ofBuffer(_hex7158);
+    r0 = pxsim.image.ofBuffer(_hex26247);
     s.tmp_1 = r0;
     r0 = pxsim_Array__push(s.tmp_0, s.tmp_1);
-    r0 = pxsim.image.ofBuffer(_hex7160);
+    r0 = pxsim.image.ofBuffer(_hex26249);
     s.tmp_2 = r0;
     r0 = pxsim_Array__push(s.tmp_0, s.tmp_2);
-    r0 = pxsim.image.ofBuffer(_hex7162);
+    r0 = pxsim.image.ofBuffer(_hex26251);
     s.tmp_3 = r0;
     r0 = pxsim_Array__push(s.tmp_0, s.tmp_3);
-    r0 = pxsim.image.ofBuffer(_hex7164);
+    r0 = pxsim.image.ofBuffer(_hex26253);
     s.tmp_4 = r0;
     r0 = pxsim_Array__push(s.tmp_0, s.tmp_4);
-    r0 = pxsim.image.ofBuffer(_hex7166);
+    r0 = pxsim.image.ofBuffer(_hex26255);
     s.tmp_5 = r0;
     r0 = pxsim_Array__push(s.tmp_0, s.tmp_5);
-    r0 = pxsim.image.ofBuffer(_hex7168);
+    r0 = pxsim.image.ofBuffer(_hex26257);
     s.tmp_6 = r0;
     r0 = pxsim_Array__push(s.tmp_0, s.tmp_6);
     s.tmp_7 = animation_runImageAnimation__P3430_mk(s);
-    s.tmp_7.arg0 = globals.Coin___4454;
+    s.tmp_7.arg0 = globals.Coin___26235;
     s.tmp_7.arg1 = s.tmp_0;
     s.tmp_7.arg2 = 500;
     s.tmp_7.arg3 = true;
-    s.callLocIdx = 98; s.pc = 62; return s.tmp_7;
+    s.callLocIdx = 99; s.pc = 62; return s.tmp_7;
   case 62:
     r0 = s.retval;
-    s.tmp_0 = sprites_create__P2317_mk(s);
-    r0 = pxsim.image.ofBuffer(_hex7172);
-    s.tmp_0.arg0 = r0;
-    s.tmp_0.arg1 = globals.Enemy___2533;
-    s.callLocIdx = 99; s.pc = 63; return s.tmp_0;
+    s.tmp_0 = game_onUpdateInterval__P3093_mk(s);
+    s.tmp_0.arg0 = 2000;
+    s.tmp_0.arg1 = inline__P26259;
+    s.callLocIdx = 101; s.pc = 63; return s.tmp_0;
   case 63:
     r0 = s.retval;
-    globals.Snake1___4455 = (r0);
-    s.tmp_0 = tiles_placeOnTile__P2825_mk(s);
-    s.tmp_0.arg0 = globals.Snake1___4455;
-    s.tmp_1 = tiles_getTileLocation__P2819_mk(s);
-    s.tmp_1.arg0 = 6;
-    s.tmp_1.arg1 = 0;
-    s.callLocIdx = 100; s.pc = 65; return s.tmp_1;
-  case 65:
-    r0 = s.retval;
-    s.tmp_0.arg1 = r0;
-    s.callLocIdx = 101; s.pc = 64; return s.tmp_0;
+    s.tmp_0 = game_onUpdateInterval__P3093_mk(s);
+    s.tmp_0.arg0 = 2000;
+    s.tmp_0.arg1 = inline__P26266;
+    s.callLocIdx = 104; s.pc = 64; return s.tmp_0;
   case 64:
     r0 = s.retval;
-    s.tmp_0 = Sprite_setVelocity__P2458_mk(s);
-    s.tmp_0.arg0 = globals.Snake1___4455;
-    s.tmp_0.arg1 = 0;
-    s.tmp_0.arg2 = 50;
-    s.callLocIdx = 102; s.pc = 66; return s.tmp_0;
-  case 66:
-    r0 = s.retval;
-    s.tmp_0 = Sprite_setBounceOnWall__P2466_mk(s);
-    s.tmp_0.arg0 = globals.Snake1___4455;
-    s.tmp_0.arg1 = true;
-    s.callLocIdx = 103; s.pc = 67; return s.tmp_0;
-  case 67:
-    r0 = s.retval;
     s.tmp_0 = game_onUpdateInterval__P3093_mk(s);
-    s.tmp_0.arg0 = 2000;
-    s.tmp_0.arg1 = inline__P7182;
-    s.callLocIdx = 105; s.pc = 68; return s.tmp_0;
-  case 68:
-    r0 = s.retval;
-    s.tmp_0 = game_onUpdateInterval__P3093_mk(s);
-    s.tmp_0.arg0 = 2000;
-    s.tmp_0.arg1 = inline__P7189;
-    s.callLocIdx = 108; s.pc = 69; return s.tmp_0;
-  case 69:
+    s.tmp_0.arg0 = 1000;
+    s.tmp_0.arg1 = inline__P26276;
+    s.callLocIdx = 110; s.pc = 65; return s.tmp_0;
+  case 65:
     r0 = s.retval;
     s.tmp_0 = forever__P2106_mk(s);
-    s.tmp_0.arg0 = inline__P7199;
-    s.callLocIdx = 109; s.pc = 70; return s.tmp_0;
-  case 70:
+    s.tmp_0.arg0 = inline__P26290;
+    s.callLocIdx = 111; s.pc = 66; return s.tmp_0;
+  case 66:
     r0 = s.retval;
     r0 = undefined;
     return leave(s, r0)
   default: oops()
 } } }
-_main___P25208.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
-_main___P25208.continuations = [  ]
+_main___P26321.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
+_main___P26321.continuations = [  ]
 
-function _main___P25208_mk(s) {
+function _main___P26321_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: _main___P25208, depth: s.depth + 1,
+        parent: s, fn: _main___P26321, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
@@ -1940,7 +1914,7 @@ function myTiles_inline__P7074_mk(s) {
 
 
 
-function inline__P7090(s) {
+function inline__P26170(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -1971,12 +1945,12 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7090.info = {"start":233,"length":92,"line":5,"column":61,"endLine":8,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
+inline__P26170.info = {"start":233,"length":92,"line":5,"column":61,"endLine":8,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
 
-function inline__P7090_mk(s) {
+function inline__P26170_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7090, depth: s.depth + 1,
+        parent: s, fn: inline__P26170, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   arg0: undefined,
@@ -1986,7 +1960,7 @@ function inline__P7090_mk(s) {
 
 
 
-function inline__P7101(s) {
+function inline__P26181(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2010,12 +1984,12 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7101.info = {"start":389,"length":60,"line":9,"column":62,"endLine":11,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
+inline__P26181.info = {"start":389,"length":60,"line":9,"column":62,"endLine":11,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
 
-function inline__P7101_mk(s) {
+function inline__P26181_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7101, depth: s.depth + 1,
+        parent: s, fn: inline__P26181, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   arg0: undefined,
@@ -2025,7 +1999,7 @@ function inline__P7101_mk(s) {
 
 
 
-function inline__P7106(s) {
+function inline__P26186(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2044,12 +2018,12 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7106.info = {"start":468,"length":39,"line":12,"column":17,"endLine":14,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
+inline__P26186.info = {"start":468,"length":39,"line":12,"column":17,"endLine":14,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
 
-function inline__P7106_mk(s) {
+function inline__P26186_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7106, depth: s.depth + 1,
+        parent: s, fn: inline__P26186, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
 } }
@@ -2057,7 +2031,7 @@ function inline__P7106_mk(s) {
 
 
 
-function inline__P7109(s) {
+function inline__P26189(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2076,12 +2050,12 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7109.info = {"start":529,"length":40,"line":15,"column":20,"endLine":17,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
+inline__P26189.info = {"start":529,"length":40,"line":15,"column":20,"endLine":17,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
 
-function inline__P7109_mk(s) {
+function inline__P26189_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7109, depth: s.depth + 1,
+        parent: s, fn: inline__P26189, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
 } }
@@ -2089,7 +2063,7 @@ function inline__P7109_mk(s) {
 
 
 
-function inline__P7114(s) {
+function inline__P26194(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2113,12 +2087,12 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7114.info = {"start":625,"length":58,"line":18,"column":54,"endLine":20,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
+inline__P26194.info = {"start":625,"length":58,"line":18,"column":54,"endLine":20,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
 
-function inline__P7114_mk(s) {
+function inline__P26194_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7114, depth: s.depth + 1,
+        parent: s, fn: inline__P26194, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   arg0: undefined,
@@ -2128,7 +2102,7 @@ function inline__P7114_mk(s) {
 
 
 
-function inline__P7121(s) {
+function inline__P26201(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2148,16 +2122,23 @@ switch (step) {
     s.callLocIdx = 83; s.pc = 1; return s.tmp_0;
   case 1:
     r0 = s.retval;
+    s.tmp_0 = sprites_destroy__P2319_mk(s);
+    s.tmp_0.arg0 = s.arg1;
+    s.tmp_0.arg1 = undefined;
+    s.tmp_0.arg2 = undefined;
+    s.callLocIdx = 84; s.pc = 2; return s.tmp_0;
+  case 2:
+    r0 = s.retval;
     r0 = undefined;
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7121.info = {"start":740,"length":60,"line":21,"column":55,"endLine":23,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
+inline__P26201.info = {"start":740,"length":93,"line":21,"column":55,"endLine":24,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":["sprite","otherSprite"]}
 
-function inline__P7121_mk(s) {
+function inline__P26201_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7121, depth: s.depth + 1,
+        parent: s, fn: inline__P26201, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   arg0: undefined,
@@ -2167,7 +2148,7 @@ function inline__P7121_mk(s) {
 
 
 
-function inline__P7182(s) {
+function inline__P26259(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2178,23 +2159,23 @@ switch (step) {
   case 0:
 
     s.tmp_0 = sprites_create__P2317_mk(s);
-    r0 = pxsim.image.ofBuffer(_hex7186);
+    r0 = pxsim.image.ofBuffer(_hex26263);
     s.tmp_0.arg0 = r0;
-    s.tmp_0.arg1 = globals.ScoreChanger___4451;
-    s.callLocIdx = 104; s.pc = 1; return s.tmp_0;
+    s.tmp_0.arg1 = globals.ScoreChanger___26165;
+    s.callLocIdx = 100; s.pc = 1; return s.tmp_0;
   case 1:
     r0 = s.retval;
-    globals.mySprite2___4452 = (r0);
+    globals.mySprite2___26214 = (r0);
     r0 = undefined;
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7182.info = {"start":3897,"length":743,"line":142,"column":28,"endLine":161,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
+inline__P26259.info = {"start":3196,"length":743,"line":123,"column":28,"endLine":142,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
 
-function inline__P7182_mk(s) {
+function inline__P26259_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7182, depth: s.depth + 1,
+        parent: s, fn: inline__P26259, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
 } }
@@ -2202,7 +2183,7 @@ function inline__P7182_mk(s) {
 
 
 
-function inline__P7189(s) {
+function inline__P26266(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2213,29 +2194,29 @@ switch (step) {
   case 0:
 
     s.tmp_0 = sprites_create__P2317_mk(s);
-    r0 = pxsim.image.ofBuffer(_hex7193);
+    r0 = pxsim.image.ofBuffer(_hex26270);
     s.tmp_0.arg0 = r0;
-    s.tmp_0.arg1 = globals.LifeChanger___4450;
-    s.callLocIdx = 106; s.pc = 1; return s.tmp_0;
+    s.tmp_0.arg1 = globals.LifeChanger___26162;
+    s.callLocIdx = 102; s.pc = 1; return s.tmp_0;
   case 1:
     r0 = s.retval;
-    globals.Coin___4454 = (r0);
+    globals.Coin___26235 = (r0);
     s.tmp_0 = tiles_placeOnRandomTile__P2826_mk(s);
-    s.tmp_0.arg0 = globals.Coin___4454;
+    s.tmp_0.arg0 = globals.Coin___26235;
     s.tmp_0.arg1 = globals.tilePath5___3741;
-    s.callLocIdx = 107; s.pc = 2; return s.tmp_0;
+    s.callLocIdx = 103; s.pc = 2; return s.tmp_0;
   case 2:
     r0 = s.retval;
     r0 = undefined;
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7189.info = {"start":4670,"length":341,"line":162,"column":28,"endLine":174,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
+inline__P26266.info = {"start":3969,"length":341,"line":143,"column":28,"endLine":155,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
 
-function inline__P7189_mk(s) {
+function inline__P26266_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7189, depth: s.depth + 1,
+        parent: s, fn: inline__P26266, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
 } }
@@ -2243,7 +2224,68 @@ function inline__P7189_mk(s) {
 
 
 
-function inline__P7199(s) {
+function inline__P26276(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    s.tmp_0 = sprites_create__P2317_mk(s);
+    r0 = pxsim.image.ofBuffer(_hex26280);
+    s.tmp_0.arg0 = r0;
+    s.tmp_0.arg1 = globals.Enemy___2533;
+    s.callLocIdx = 105; s.pc = 1; return s.tmp_0;
+  case 1:
+    r0 = s.retval;
+    globals.Snake1___26212 = (r0);
+    s.tmp_0 = tiles_placeOnTile__P2825_mk(s);
+    s.tmp_0.arg0 = globals.Snake1___26212;
+    s.tmp_1 = tiles_getTileLocation__P2819_mk(s);
+    s.tmp_1.arg0 = 6;
+    s.tmp_1.arg1 = 0;
+    s.callLocIdx = 106; s.pc = 3; return s.tmp_1;
+  case 3:
+    r0 = s.retval;
+    s.tmp_0.arg1 = r0;
+    s.callLocIdx = 107; s.pc = 2; return s.tmp_0;
+  case 2:
+    r0 = s.retval;
+    s.tmp_0 = Sprite_setVelocity__P2458_mk(s);
+    s.tmp_0.arg0 = globals.Snake1___26212;
+    s.tmp_0.arg1 = 0;
+    s.tmp_0.arg2 = 50;
+    s.callLocIdx = 108; s.pc = 4; return s.tmp_0;
+  case 4:
+    r0 = s.retval;
+    s.tmp_0 = Sprite_setBounceOnWall__P2466_mk(s);
+    s.tmp_0.arg0 = globals.Snake1___26212;
+    s.tmp_0.arg1 = true;
+    s.callLocIdx = 109; s.pc = 5; return s.tmp_0;
+  case 5:
+    r0 = s.retval;
+    r0 = undefined;
+    return leave(s, r0)
+  default: oops()
+} } }
+inline__P26276.info = {"start":4340,"length":855,"line":156,"column":28,"endLine":178,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
+
+function inline__P26276_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: inline__P26276, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  tmp_1: undefined,
+} }
+
+
+
+
+function inline__P26290(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -2257,12 +2299,12 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-inline__P7199.info = {"start":5021,"length":17,"line":175,"column":8,"endLine":177,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
+inline__P26290.info = {"start":5205,"length":17,"line":179,"column":8,"endLine":181,"endColumn":1,"fileName":"main.ts","functionName":"inline","argumentNames":[]}
 
-function inline__P7199_mk(s) {
+function inline__P26290_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: inline__P7199, depth: s.depth + 1,
+        parent: s, fn: inline__P26290, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
 } }
 
@@ -2598,6 +2640,355 @@ function helpers_arrayForEach__P110_mk(s) {
   i___7247: undefined,
   arg0: undefined,
   arg1: undefined,
+} }
+
+
+
+
+function Sprite_setBounceOnWall__P2466(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.arg1 = (s.lambdaArgs[1]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    s.tmp_0 = Sprite_setFlag__P2467_mk(s);
+    s.tmp_0.arg0 = s.arg0;
+    s.tmp_0.arg1 = 32;
+    s.tmp_0.arg2 = s.arg1;
+    s.callLocIdx = 486; s.pc = 1; return s.tmp_0;
+  case 1:
+    r0 = s.retval;
+    r0 = undefined;
+    return leave(s, r0)
+  default: oops()
+} } }
+Sprite_setBounceOnWall__P2466.info = {"start":23151,"length":87,"line":746,"column":4,"endLine":748,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"setBounceOnWall","argumentNames":["this","on"]}
+
+function Sprite_setBounceOnWall__P2466_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_setBounceOnWall__P2466, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  arg0: undefined,
+  arg1: undefined,
+} }
+
+
+
+
+function Sprite_setFlag__P2467(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.arg1 = (s.lambdaArgs[1]);
+      s.arg2 = (s.lambdaArgs[2]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    r0 = pxsim_numops_toBoolDecr(s.arg2);
+    if (!r0) { step = 1; continue; }
+    s.tmp_0 = r0 = s.arg0;
+    r0 = s.tmp_0.fields["flags"];
+    s.tmp_2 = r0;
+    r0 = (s.tmp_2 | s.arg1);
+    s.tmp_1 = r0;
+    r0 = (s.tmp_0).fields["flags"] = (s.tmp_1);
+    { step = 2; continue; }
+  case 1:
+    s.tmp_0 = r0 = s.arg0;
+    r0 = s.arg0.fields["flags"];
+    s.tmp_4 = r0;
+    r0 = (~ s.tmp_4);
+    s.tmp_3 = r0;
+    r0 = (s.tmp_3 | s.arg1);
+    s.tmp_2 = r0;
+    r0 = (~ s.tmp_2);
+    s.tmp_1 = r0;
+    r0 = (s.tmp_0).fields["flags"] = (s.tmp_1);
+  case 2:
+    r0 = undefined;
+    return leave(s, r0)
+  default: oops()
+} } }
+Sprite_setFlag__P2467.info = {"start":23490,"length":130,"line":758,"column":4,"endLine":761,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"setFlag","argumentNames":["this","flag","on"]}
+
+function Sprite_setFlag__P2467_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_setFlag__P2467, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  tmp_1: undefined,
+  tmp_2: undefined,
+  tmp_3: undefined,
+  tmp_4: undefined,
+  arg0: undefined,
+  arg1: undefined,
+  arg2: undefined,
+} }
+
+
+
+
+function Sprite_setVelocity__P2458(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.arg1 = (s.lambdaArgs[1]);
+      s.arg2 = (s.lambdaArgs[2]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    s.tmp_0 = Sprite_vx__P2402_mk(s);
+    s.tmp_0.arg0 = s.arg0;
+    s.tmp_0.arg1 = s.arg1;
+    s.callLocIdx = 472; s.pc = 1; return s.tmp_0;
+  case 1:
+    r0 = s.retval;
+    s.tmp_0 = Sprite_vy__P2404_mk(s);
+    s.tmp_0.arg0 = s.arg0;
+    s.tmp_0.arg1 = s.arg2;
+    s.callLocIdx = 473; s.pc = 2; return s.tmp_0;
+  case 2:
+    r0 = s.retval;
+    r0 = undefined;
+    return leave(s, r0)
+  default: oops()
+} } }
+Sprite_setVelocity__P2458.info = {"start":17780,"length":93,"line":598,"column":4,"endLine":601,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"setVelocity","argumentNames":["this","vx","vy"]}
+
+function Sprite_setVelocity__P2458_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_setVelocity__P2458, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  arg0: undefined,
+  arg1: undefined,
+  arg2: undefined,
+} }
+
+
+
+
+function Sprite_vy__P2404(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.arg1 = (s.lambdaArgs[1]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    s.tmp_0 = r0 = s.arg0;
+    r0 = (s.arg1 * 256);
+    s.tmp_2 = r0;
+    r0 = (s.tmp_2 | 0);
+    s.tmp_1 = r0;
+    r0 = (s.tmp_0).fields["_vy"] = (s.tmp_1);
+    r0 = undefined;
+    return leave(s, r0)
+  default: oops()
+} } }
+Sprite_vy__P2404.info = {"start":4199,"length":51,"line":157,"column":4,"endLine":159,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vy","argumentNames":["this","v"]}
+
+function Sprite_vy__P2404_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_vy__P2404, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  tmp_1: undefined,
+  tmp_2: undefined,
+  arg0: undefined,
+  arg1: undefined,
+} }
+
+
+
+
+function Sprite_vy__P2403(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    r0 = s.arg0.fields["_vy"];
+    s.tmp_0 = r0;
+    r0 = (s.tmp_0 / 256);
+    return leaveAccessor(s, r0)
+  default: oops()
+} } }
+Sprite_vy__P2403.info = {"start":3987,"length":60,"line":151,"column":4,"endLine":153,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vy","argumentNames":["this"]}
+Sprite_vy__P2403.isGetter = true;
+
+function Sprite_vy__P2403_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_vy__P2403, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  arg0: undefined,
+} }
+
+
+
+
+function Fx_toFloat__P180(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.lambdaArgs = null;
+    }
+    r0 = (s.arg0 / 256);
+    return leave(s, r0)
+  default: oops()
+} } }
+Fx_toFloat__P180.info = {"start":2470,"length":81,"line":77,"column":4,"endLine":79,"endColumn":5,"fileName":"pxt_modules/base/fixed.ts","functionName":"toFloat","argumentNames":["v"]}
+
+function Fx_toFloat__P180_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Fx_toFloat__P180, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  arg0: undefined,
+} }
+
+
+
+
+function Sprite_vx__P2402(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.arg1 = (s.lambdaArgs[1]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    s.tmp_0 = r0 = s.arg0;
+    r0 = (s.arg1 * 256);
+    s.tmp_2 = r0;
+    r0 = (s.tmp_2 | 0);
+    s.tmp_1 = r0;
+    r0 = (s.tmp_0).fields["_vx"] = (s.tmp_1);
+    r0 = undefined;
+    return leave(s, r0)
+  default: oops()
+} } }
+Sprite_vx__P2402.info = {"start":3768,"length":51,"line":144,"column":4,"endLine":146,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vx","argumentNames":["this","v"]}
+
+function Sprite_vx__P2402_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_vx__P2402, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  tmp_1: undefined,
+  tmp_2: undefined,
+  arg0: undefined,
+  arg1: undefined,
+} }
+
+
+
+
+function Sprite_vx__P2401(s) {
+let r0 = s.r0, step = s.pc;
+s.pc = -1;
+
+
+while (true) {
+if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
+switch (step) {
+  case 0:
+
+    if (s.lambdaArgs) {
+      s.arg0 = (s.lambdaArgs[0]);
+      s.lambdaArgs = null;
+    }
+    r0 = s.arg0;
+    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
+    r0 = s.arg0.fields["_vx"];
+    s.tmp_0 = r0;
+    r0 = (s.tmp_0 / 256);
+    return leaveAccessor(s, r0)
+  default: oops()
+} } }
+Sprite_vx__P2401.info = {"start":3556,"length":60,"line":138,"column":4,"endLine":140,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vx","argumentNames":["this"]}
+Sprite_vx__P2401.isGetter = true;
+
+function Sprite_vx__P2401_mk(s) {
+    checkStack(s.depth);
+    return {
+        parent: s, fn: Sprite_vx__P2401, depth: s.depth + 1,
+        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
+  tmp_0: undefined,
+  arg0: undefined,
 } }
 
 
@@ -3877,37 +4268,6 @@ function Sprite_y__P2399_mk(s) {
   tmp_2: undefined,
   tmp_3: undefined,
   tmp_4: undefined,
-  arg0: undefined,
-} }
-
-
-
-
-function Fx_toFloat__P180(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.lambdaArgs = null;
-    }
-    r0 = (s.arg0 / 256);
-    return leave(s, r0)
-  default: oops()
-} } }
-Fx_toFloat__P180.info = {"start":2470,"length":81,"line":77,"column":4,"endLine":79,"endColumn":5,"fileName":"pxt_modules/base/fixed.ts","functionName":"toFloat","argumentNames":["v"]}
-
-function Fx_toFloat__P180_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Fx_toFloat__P180, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   arg0: undefined,
 } }
 
@@ -5590,324 +5950,6 @@ function control_EventHandler_register_inline__P7977_mk(s) {
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
-} }
-
-
-
-
-function Sprite_setBounceOnWall__P2466(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.arg1 = (s.lambdaArgs[1]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    s.tmp_0 = Sprite_setFlag__P2467_mk(s);
-    s.tmp_0.arg0 = s.arg0;
-    s.tmp_0.arg1 = 32;
-    s.tmp_0.arg2 = s.arg1;
-    s.callLocIdx = 486; s.pc = 1; return s.tmp_0;
-  case 1:
-    r0 = s.retval;
-    r0 = undefined;
-    return leave(s, r0)
-  default: oops()
-} } }
-Sprite_setBounceOnWall__P2466.info = {"start":23151,"length":87,"line":746,"column":4,"endLine":748,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"setBounceOnWall","argumentNames":["this","on"]}
-
-function Sprite_setBounceOnWall__P2466_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_setBounceOnWall__P2466, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  arg0: undefined,
-  arg1: undefined,
-} }
-
-
-
-
-function Sprite_setFlag__P2467(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.arg1 = (s.lambdaArgs[1]);
-      s.arg2 = (s.lambdaArgs[2]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    r0 = pxsim_numops_toBoolDecr(s.arg2);
-    if (!r0) { step = 1; continue; }
-    s.tmp_0 = r0 = s.arg0;
-    r0 = s.tmp_0.fields["flags"];
-    s.tmp_2 = r0;
-    r0 = (s.tmp_2 | s.arg1);
-    s.tmp_1 = r0;
-    r0 = (s.tmp_0).fields["flags"] = (s.tmp_1);
-    { step = 2; continue; }
-  case 1:
-    s.tmp_0 = r0 = s.arg0;
-    r0 = s.arg0.fields["flags"];
-    s.tmp_4 = r0;
-    r0 = (~ s.tmp_4);
-    s.tmp_3 = r0;
-    r0 = (s.tmp_3 | s.arg1);
-    s.tmp_2 = r0;
-    r0 = (~ s.tmp_2);
-    s.tmp_1 = r0;
-    r0 = (s.tmp_0).fields["flags"] = (s.tmp_1);
-  case 2:
-    r0 = undefined;
-    return leave(s, r0)
-  default: oops()
-} } }
-Sprite_setFlag__P2467.info = {"start":23490,"length":130,"line":758,"column":4,"endLine":761,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"setFlag","argumentNames":["this","flag","on"]}
-
-function Sprite_setFlag__P2467_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_setFlag__P2467, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  tmp_1: undefined,
-  tmp_2: undefined,
-  tmp_3: undefined,
-  tmp_4: undefined,
-  arg0: undefined,
-  arg1: undefined,
-  arg2: undefined,
-} }
-
-
-
-
-function Sprite_setVelocity__P2458(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.arg1 = (s.lambdaArgs[1]);
-      s.arg2 = (s.lambdaArgs[2]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    s.tmp_0 = Sprite_vx__P2402_mk(s);
-    s.tmp_0.arg0 = s.arg0;
-    s.tmp_0.arg1 = s.arg1;
-    s.callLocIdx = 472; s.pc = 1; return s.tmp_0;
-  case 1:
-    r0 = s.retval;
-    s.tmp_0 = Sprite_vy__P2404_mk(s);
-    s.tmp_0.arg0 = s.arg0;
-    s.tmp_0.arg1 = s.arg2;
-    s.callLocIdx = 473; s.pc = 2; return s.tmp_0;
-  case 2:
-    r0 = s.retval;
-    r0 = undefined;
-    return leave(s, r0)
-  default: oops()
-} } }
-Sprite_setVelocity__P2458.info = {"start":17780,"length":93,"line":598,"column":4,"endLine":601,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"setVelocity","argumentNames":["this","vx","vy"]}
-
-function Sprite_setVelocity__P2458_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_setVelocity__P2458, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  arg0: undefined,
-  arg1: undefined,
-  arg2: undefined,
-} }
-
-
-
-
-function Sprite_vy__P2404(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.arg1 = (s.lambdaArgs[1]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    s.tmp_0 = r0 = s.arg0;
-    r0 = (s.arg1 * 256);
-    s.tmp_2 = r0;
-    r0 = (s.tmp_2 | 0);
-    s.tmp_1 = r0;
-    r0 = (s.tmp_0).fields["_vy"] = (s.tmp_1);
-    r0 = undefined;
-    return leave(s, r0)
-  default: oops()
-} } }
-Sprite_vy__P2404.info = {"start":4199,"length":51,"line":157,"column":4,"endLine":159,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vy","argumentNames":["this","v"]}
-
-function Sprite_vy__P2404_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_vy__P2404, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  tmp_1: undefined,
-  tmp_2: undefined,
-  arg0: undefined,
-  arg1: undefined,
-} }
-
-
-
-
-function Sprite_vy__P2403(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    r0 = s.arg0.fields["_vy"];
-    s.tmp_0 = r0;
-    r0 = (s.tmp_0 / 256);
-    return leaveAccessor(s, r0)
-  default: oops()
-} } }
-Sprite_vy__P2403.info = {"start":3987,"length":60,"line":151,"column":4,"endLine":153,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vy","argumentNames":["this"]}
-Sprite_vy__P2403.isGetter = true;
-
-function Sprite_vy__P2403_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_vy__P2403, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  arg0: undefined,
-} }
-
-
-
-
-function Sprite_vx__P2402(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.arg1 = (s.lambdaArgs[1]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    s.tmp_0 = r0 = s.arg0;
-    r0 = (s.arg1 * 256);
-    s.tmp_2 = r0;
-    r0 = (s.tmp_2 | 0);
-    s.tmp_1 = r0;
-    r0 = (s.tmp_0).fields["_vx"] = (s.tmp_1);
-    r0 = undefined;
-    return leave(s, r0)
-  default: oops()
-} } }
-Sprite_vx__P2402.info = {"start":3768,"length":51,"line":144,"column":4,"endLine":146,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vx","argumentNames":["this","v"]}
-
-function Sprite_vx__P2402_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_vx__P2402, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  tmp_1: undefined,
-  tmp_2: undefined,
-  arg0: undefined,
-  arg1: undefined,
-} }
-
-
-
-
-function Sprite_vx__P2401(s) {
-let r0 = s.r0, step = s.pc;
-s.pc = -1;
-
-
-while (true) {
-if (yieldSteps-- < 0 && maybeYield(s, step, r0) || runtime !== pxsim.runtime) return null;
-switch (step) {
-  case 0:
-
-    if (s.lambdaArgs) {
-      s.arg0 = (s.lambdaArgs[0]);
-      s.lambdaArgs = null;
-    }
-    r0 = s.arg0;
-    if (!checkSubtype(r0, Sprite__C2383_VT)) failedCast(r0, Sprite__C2383_VT);
-    r0 = s.arg0.fields["_vx"];
-    s.tmp_0 = r0;
-    r0 = (s.tmp_0 / 256);
-    return leaveAccessor(s, r0)
-  default: oops()
-} } }
-Sprite_vx__P2401.info = {"start":3556,"length":60,"line":138,"column":4,"endLine":140,"endColumn":5,"fileName":"pxt_modules/game/sprite.ts","functionName":"vx","argumentNames":["this"]}
-Sprite_vx__P2401.isGetter = true;
-
-function Sprite_vx__P2401_mk(s) {
-    checkStack(s.depth);
-    return {
-        parent: s, fn: Sprite_vx__P2401, depth: s.depth + 1,
-        pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
-  tmp_0: undefined,
-  arg0: undefined,
 } }
 
 
@@ -64340,7 +64382,7 @@ const sprites_BaseSpriteSayRenderer__C2282_VT = mkVTable({
   },
 });
 
-const breakpoints = setupDebugger(1, ["transparency16___4457","Goal___4449","LifeChanger___4450","ScoreChanger___4451","mySprite___4453","Coin___4454","Snake1___4455","mySprite2___4452"])
+const breakpoints = setupDebugger(1, ["transparency16___4457","Goal___26159","LifeChanger___26162","ScoreChanger___26165","mySprite___26222","Coin___26235","mySprite2___26214","Snake1___26212"])
 
-return _main___P25208
+return _main___P26321
 })
