@@ -19,6 +19,9 @@ info.onCountdownEnd(function () {
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Goal, function (sprite, otherSprite) {
     game.gameOver(true)
 })
+sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSprite) {
+    info.changeLifeBy(-1)
+})
 let mySprite2: Sprite = null
 info.setScore(0)
 info.setLife(3)
